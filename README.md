@@ -1,10 +1,8 @@
 # Mashal Imtiaz
 
-I'm an engineer drawn to hardware security and the human side of technical work. One of my first shipped features brought Microsoft Pluton security-processor information into the Windows Security app. I wrote the engineering design and built the screen.
+I'm an engineer drawn to learning and to the human side of technical work. I write about what I care about most: knowledge, and the agency it gives us. This blog is where I work through hard ideas and the lessons they leave behind, in ordinary language.
 
-I write about what it takes to make complex systems understandable: clear explanations, shared ownership, and the work that continues after code ships. My blog is where I work through those lessons in ordinary language.
-
-[Blog](https://imtiazmashal.github.io/writing/) | [Substack](https://mishimti.substack.com/) | [Writing on GitHub](https://github.com/imtiazmashal/writing)
+[Blog](https://imtiazmashal.github.io/writing/) | [Substack](https://mishimti.substack.com/) | [LinkedIn](https://www.linkedin.com/in/mashal-imtiaz-67736b164/)
 
 ## Selected work
 
