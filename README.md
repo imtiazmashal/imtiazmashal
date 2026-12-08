@@ -7,9 +7,8 @@ I'm an engineer drawn to learning and to the human side of technical work. I wri
 ## Selected work
 
 - **[Writing](https://github.com/imtiazmashal/writing)** - A mobile-friendly, tracker-free Jekyll blog, published with GitHub Pages.
-- **[Microsoft Pluton in Windows Security](https://imtiazmashal.github.io/writing/why-a-security-chip-needed-a-ui/)** - Making hardware security information understandable on supported Windows 11 PCs.
 
 ## Recent writing
 
-- **[Security is just health for devices, even laptops get check-ups](https://imtiazmashal.github.io/writing/how-your-laptop-proves-its-healthy/)** - December 7, 2026. How did your laptop wake up today?
+- **[Security is just health for devices, even laptops get check-ups](https://imtiazmashal.github.io/writing/how-your-laptop-proves-its-healthy/)** - December 7, 2026. How did your device wake up today?
 - **[Why a security chip needed a UI](https://imtiazmashal.github.io/writing/why-a-security-chip-needed-a-ui/)** - November 30, 2026. On making invisible protection understandable.
