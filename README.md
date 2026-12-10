@@ -10,5 +10,6 @@ I'm an engineer drawn to learning and to the human side of technical work. I wri
 
 ## Recent writing
 
+- **[Before you hand over the keys](https://imtiazmashal.github.io/writing/before-you-hand-over-the-keys/)** - December 9, 2026. On teaching an AI agent what a good decision looks like.
 - **[Security is just health for devices, even laptops get check-ups](https://imtiazmashal.github.io/writing/how-your-laptop-proves-its-healthy/)** - December 7, 2026. How did your device wake up today?
 - **[Why a security chip needed a UI](https://imtiazmashal.github.io/writing/why-a-security-chip-needed-a-ui/)** - November 30, 2026. On making invisible protection understandable.
